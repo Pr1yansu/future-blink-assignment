@@ -1,4 +1,4 @@
-# MERN Flow Builder Application
+# Flow Builder
 
 A full-stack application that allows users to create, manage, and visualize flowcharts. Built with the MERN stack (MongoDB, Express, React, Node.js) and React Flow.
 
@@ -39,8 +39,8 @@ A full-stack application that allows users to create, manage, and visualize flow
 ### 1. Clone the Repository
 
 ```bash
-git clone <repository-url>
-cd assignments
+git clone https://github.com/Pr1yansu/future-blink-assignment
+cd future-blink-assignment
 ```
 
 ### 2. Backend Setup
